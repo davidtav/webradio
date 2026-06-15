@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/x-icon" href="./favicom.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/98.css" />
+    <title>Music Player 98</title>
+  </head>
+  <body>
+    <div class="win98">
+      <div class="window" style="width: 390px">
+        <div class="title-bar">
+          <div class="title-bar-text">Music Player 98</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimize"></button>
+            <button aria-label="Maximize"></button>
+            <button aria-label="Close"></button>
+          </div>
+        </div>
+        <div class="window-body">
+          <div class="details">
+            <button
+              id="btn-load"
+              style="width: 100%; margin-bottom: 15px; font-weight: bold"
+            >
+              Buscar radios
+            </button>
+            <div class="field-row" style="width: 100%; margin-bottom: 10px">
+              <label for="search-input">Busca</label>
+              <input id="search-input" type="text" value="" />
+            </div>
+            <div class="field-row" style="width: 100%; margin-bottom: 10px">
+              <label for="country-select">Pais</label>
+              <select id="country-select">
+                <option value="BR" selected>Brasil</option>
+                <option value="US">EUA</option>
+                <option value="PT">Portugal</option>
+                <option value="">Todos</option>
+              </select>
+            </div>
+            <div class="field-row" style="width: 100%; margin-bottom: 10px">
+              <label for="state-select">Estado</label>
+              <select id="state-select">
+                <option value="">Todos</option>
+                <option value="AC" data-state="Acre">AC</option>
+                <option value="AL" data-state="Alagoas">AL</option>
+                <option value="AP" data-state="Amapa">AP</option>
+                <option value="AM" data-state="Amazonas">AM</option>
+                <option value="BA" data-state="Bahia">BA</option>
+                <option value="CE" data-state="Ceara">CE</option>
+                <option value="DF" data-state="Distrito Federal">DF</option>
+                <option value="ES" data-state="Espirito Santo">ES</option>
+                <option value="GO" data-state="Goias">GO</option>
+                <option value="MA" data-state="Maranhao">MA</option>
+                <option value="MT" data-state="Mato Grosso">MT</option>
+                <option value="MS" data-state="Mato Grosso do Sul">MS</option>
+                <option value="MG" data-state="Minas Gerais">MG</option>
+                <option value="PA" data-state="Para">PA</option>
+                <option value="PB" data-state="Paraiba">PB</option>
+                <option value="PR" data-state="Parana">PR</option>
+                <option value="PE" data-state="Pernambuco">PE</option>
+                <option value="PI" data-state="Piaui">PI</option>
+                <option value="RJ" data-state="Rio de Janeiro">RJ</option>
+                <option value="RN" data-state="Rio Grande do Norte">RN</option>
+                <option value="RS" data-state="Rio Grande do Sul">RS</option>
+                <option value="RO" data-state="Rondonia">RO</option>
+                <option value="RR" data-state="Roraima">RR</option>
+                <option value="SC" data-state="Santa Catarina">SC</option>
+                <option value="SP" data-state="Sao Paulo">SP</option>
+                <option value="SE" data-state="Sergipe">SE</option>
+                <option value="TO" data-state="Tocantins">TO</option>
+              </select>
+            </div>
+            <div class="names">
+              <h4 class="track-name">
+                <span class="music-name">Selecione uma radio</span>
+              </h4>
+            </div>
+            <div class="track-art">
+              <img id="music-image" alt="Album Art" class="img" />
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="controls">
+              <button class="btn" id="btn-prev">Previous</button>
+              <button class="btn" id="btn-play">Play</button>
+              <button class="btn" id="btn-next">Next</button>
+              <div class="field-row" style="width: 200px">
+                <label for="range25">Volume</label>
+                <label for="volume-range">Low</label>
+                <input
+                  id="volume-range"
+                  type="range"
+                  min="1"
+                  max="100"
+                  value="50"
+                />
+                <label for="volume-range">High</label>
+              </div>
+            </div>
+          </div>
+          <div class="sunken-panel" style="height: 105px; width: 340px">
+            <table class="interactive">
+              <colgroup>
+                <col class="station-name-col" />
+                <col class="station-status-col" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>Radio</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody class="music-list">
+                <tr>
+                  <td>Carregando radios...</td>
+                  <td>online</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="status-bar">
+          <p class="status-bar-field" id="current-time">READY</p>
+          <p class="status-bar-field" id="duration">RADIO</p>
+        </div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
